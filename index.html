@@ -1,751 +1,346 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BAG Dr. medic Alexandra Elias & Dr. medic Sam Elias — Mobile Anästhesie</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narkose Elias – Mobile Anästhesie in Hattingen &amp; Ruhrgebiet</title>
+<meta name="description" content="Mobile Anästhesie direkt in der Praxis Ihres Operateurs. Fachärzte für Anästhesiologie mit Schwerpunkt Angstpatienten. Deutsch, Română, English, العربية.">
+<meta name="theme-color" content="#223B57">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGlhcyBQcmF4aXMg4oCTIEZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGNEY1RjYiLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI0I5QkZDNiIvPjxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiNFOEVBRUMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5QkEzQUMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic2lsdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjJGM0Y0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzNDOUNGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImVrZyIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI1IiBzdG9wLWNvbG9yPSIjRDMzNDNBIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiNEMzM0M0EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggaWQ9ImFyYyIgZD0iTSAxOSAxMDAgQSA4MSA4MSAwIDAgMCAxODEgMTAwIi8+PC9kZWZzPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iOTkiIGZpbGw9InVybCgjcmluZykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk0IiBmaWxsPSIjMjIzQjU3Ii8+PHRleHQgeD0iMTAwIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTE2IiBmaWxsPSJ1cmwoI3NpbHZlcikiPkU8L3RleHQ+PHBhdGggZD0iTTI2IDg0IEg3NyBMODYgNTIgTDk2IDEwMiBMMTA3IDcyIEwxMTMgOTIgTDExNyA4NCBIMTc0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZWtnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjEwMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNGRkZGRkYiPkVsaWFzPC90ZXh0Pjx0ZXh0IHg9IjEwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNDM0M5Q0YiPlByYXhpczwvdGV4dD48dGV4dCBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSIuMyI+PHRleHRQYXRoIGhyZWY9IiNhcmMiIHhsaW5rOmhyZWY9IiNhcmMiIHN0YXJ0T2Zmc2V0PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llPC90ZXh0UGF0aD48L3RleHQ+PC9zdmc+">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGlhcyBQcmF4aXMg4oCTIEZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGNEY1RjYiLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI0I5QkZDNiIvPjxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiNFOEVBRUMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5QkEzQUMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic2lsdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjJGM0Y0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzNDOUNGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImVrZyIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI1IiBzdG9wLWNvbG9yPSIjRDMzNDNBIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiNEMzM0M0EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggaWQ9ImFyYyIgZD0iTSAxOSAxMDAgQSA4MSA4MSAwIDAgMCAxODEgMTAwIi8+PC9kZWZzPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iOTkiIGZpbGw9InVybCgjcmluZykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk0IiBmaWxsPSIjMjIzQjU3Ii8+PHRleHQgeD0iMTAwIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTE2IiBmaWxsPSJ1cmwoI3NpbHZlcikiPkU8L3RleHQ+PHBhdGggZD0iTTI2IDg0IEg3NyBMODYgNTIgTDk2IDEwMiBMMTA3IDcyIEwxMTMgOTIgTDExNyA4NCBIMTc0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZWtnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjEwMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNGRkZGRkYiPkVsaWFzPC90ZXh0Pjx0ZXh0IHg9IjEwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNDM0M5Q0YiPlByYXhpczwvdGV4dD48dGV4dCBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSIuMyI+PHRleHRQYXRoIGhyZWY9IiNhcmMiIHhsaW5rOmhyZWY9IiNhcmMiIHN0YXJ0T2Zmc2V0PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llPC90ZXh0UGF0aD48L3RleHQ+PC9zdmc+">
 <style>
-  :root {
-    --bg: #ECEEE6;
-    --bg-panel: #E1E6DA;
-    --ink: #15241F;
-    --ink-soft: #3E5049;
-    --teal: #0D3B36;
-    --teal-dark: #082421;
-    --gold: #B3873C;
-    --gold-dark: #8F6C2E;
-    --line: #C7CBB5;
-    --paper: #F6F5EE;
-    --display: 'Fraunces', serif;
-    --body: 'Public Sans', sans-serif;
-    --mono: 'IBM Plex Mono', monospace;
+  :root{
+    --navy:#223B57; --navy-dark:#172A40; --navy-tint:#EDF1F6; --navy-line:#D6DDE6;
+    --silver:#B9C0C8; --red:#D3343A; --text:#1E2C3B; --muted:#55657A; --bg:#FFFFFF; --soft:#F6F8FA;
+    --radius:14px;
   }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:17px}
+  a{color:var(--navy)}
+  img{max-width:100%}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{color:var(--navy-dark);line-height:1.2;margin:0}
+  h2{font-size:clamp(28px,3.4vw,38px)}
+  h3{font-size:20px}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+  .lead{font-size:19px;color:var(--muted);max-width:640px}
+  section{padding:84px 0}
+  .soft{background:var(--soft)}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:10px;border:2px solid var(--navy);transition:background .15s,color .15s}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-dark);border-color:var(--navy-dark)}
+  .btn-ghost{background:transparent;color:var(--navy)}
+  .btn-ghost:hover{background:var(--navy-tint)}
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--navy-line)}
+  .head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;max-width:1160px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:52px;height:52px}
+  .brand b{display:block;font-size:20px;color:var(--navy-dark)}
+  .brand span{display:block;font-size:13px;color:var(--muted)}
+  nav.main{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500}
+  nav.main a{text-decoration:none;color:var(--text)}
+  nav.main a:hover{color:var(--red)}
+  nav.main a.btn{color:#fff;padding:10px 18px}
+  nav.main a.btn:hover{color:#fff}
 
-  html { scroll-behavior: smooth; }
+  /* Hero */
+  .hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--navy-tint),#fff)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(34px,5vw,54px);margin-bottom:20px}
+  .hero-logo{justify-self:center;width:min(320px,80%);filter:drop-shadow(0 18px 30px rgba(34,59,87,.25))}
+  .paths{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:640px}
+  .path{display:block;text-decoration:none;background:#fff;border:1px solid var(--navy-line);border-radius:var(--radius);padding:20px 22px;transition:border-color .15s,box-shadow .15s}
+  .path:hover{border-color:var(--navy);box-shadow:0 8px 24px rgba(34,59,87,.12)}
+  .path small{display:block;color:var(--muted);font-size:14px}
+  .path strong{display:block;font-size:19px;color:var(--navy-dark);margin:2px 0}
+  .path span{font-size:14px;color:var(--red);font-weight:600}
+  .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .langs span{background:#fff;border:1px solid var(--navy-line);padding:5px 12px;border-radius:999px;font-size:14px;color:var(--muted)}
 
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--body);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
+  .ekg{display:block;width:100%;height:28px;margin:0}
 
-  a { color: inherit; }
+  /* Cards & steps */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
+  .card{background:#fff;border:1px solid var(--navy-line);border-radius:var(--radius);padding:24px}
+  .card h3{margin-bottom:8px}
+  .card p{margin:0;color:var(--muted)}
+  .num{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.08em;margin-bottom:6px;display:block}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px;counter-reset:s}
+  .step{position:relative;padding-top:52px}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center}
+  .step h3{font-size:18px;margin-bottom:6px}
+  .step p{margin:0;color:var(--muted);font-size:16px}
 
-  img, svg { display: block; max-width: 100%; }
+  .anamnese{margin-top:48px;background:var(--navy);color:#fff;border-radius:18px;padding:36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+  .anamnese h3{color:#fff;font-size:24px;margin-bottom:8px}
+  .anamnese p{margin:0;color:#D6DDE6}
+  .anamnese .btn{background:#fff;color:var(--navy);border-color:#fff;white-space:nowrap}
+  .anamnese .btn:hover{background:var(--navy-tint)}
 
-  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 32px; }
+  .info li{margin-bottom:6px}
+  .info ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+  .note{margin-top:24px;font-size:15px;color:var(--muted)}
 
-  /* ---------- Nav ---------- */
-  header.nav {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: rgba(236, 238, 230, 0.92);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 18px 32px;
-    max-width: 1140px;
-    margin: 0 auto;
-  }
-  .brand {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 1.15rem;
-    letter-spacing: 0.01em;
-    color: var(--teal-dark);
-  }
-  .brand span { color: var(--gold-dark); }
-  nav.links { display: flex; gap: 28px; }
-  nav.links a {
-    text-decoration: none;
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    font-weight: 500;
-    transition: color 0.2s ease;
-  }
-  nav.links a:hover, nav.links a:focus-visible { color: var(--gold-dark); }
-  .nav-cta {
-    background: var(--teal-dark);
-    color: var(--paper) !important;
-    padding: 9px 18px;
-    border-radius: 3px;
-    font-size: 0.88rem !important;
-    font-weight: 600 !important;
-  }
-  .nav-cta:hover { background: var(--teal); }
-  #menu-toggle { display: none; }
-  .menu-btn { display: none; }
+  .calm{margin-top:40px;border-left:4px solid var(--red);background:#fff;border-radius:0 var(--radius) var(--radius) 0;padding:24px 28px}
+  .calm h3{margin-bottom:8px}
+  .calm p{margin:0;color:var(--muted)}
 
-  /* ---------- Hero ---------- */
-  .hero {
-    background: var(--teal-dark);
-    color: var(--paper);
-    padding: 110px 0 90px;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: "";
-    position: absolute;
-    right: -10%;
-    top: -20%;
-    width: 620px;
-    height: 620px;
-    border: 1px solid rgba(246,245,238,0.10);
-    border-radius: 50%;
-  }
-  .hero::after {
-    content: "";
-    position: absolute;
-    right: 4%;
-    top: 12%;
-    width: 380px;
-    height: 380px;
-    border: 1px solid rgba(246,245,238,0.14);
-    border-radius: 50%;
-  }
-  .hero-eyebrow {
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #D9C08A;
-    margin-bottom: 22px;
-  }
-  .hero h1 {
-    font-family: var(--display);
-    font-weight: 500;
-    font-size: clamp(2.3rem, 5vw, 3.8rem);
-    line-height: 1.08;
-    max-width: 15ch;
-    color: var(--paper);
-  }
-  .hero h1 em {
-    font-style: italic;
-    font-weight: 300;
-    color: #E7C888;
-  }
-  .hero p.lead {
-    margin-top: 26px;
-    max-width: 46ch;
-    font-size: 1.08rem;
-    color: #C7D3CD;
-  }
-  .hero-actions {
-    margin-top: 38px;
-    display: flex;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .btn {
-    display: inline-block;
-    padding: 13px 26px;
-    border-radius: 3px;
-    font-weight: 600;
-    font-size: 0.94rem;
-    text-decoration: none;
-    transition: all 0.2s ease;
-    border: 1px solid transparent;
-  }
-  .btn-primary { background: var(--gold); color: var(--teal-dark); }
-  .btn-primary:hover { background: #C79A4E; }
-  .btn-ghost { border-color: rgba(246,245,238,0.35); color: var(--paper); }
-  .btn-ghost:hover { border-color: var(--paper); background: rgba(246,245,238,0.06); }
+  /* Team */
+  .team{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .person{display:flex;gap:20px;align-items:flex-start;background:#fff;border:1px solid var(--navy-line);border-radius:var(--radius);padding:24px}
+  .photo{flex:0 0 104px;height:128px;border-radius:12px;background:var(--navy-tint);display:grid;place-items:center;color:var(--muted);font-size:12px;text-align:center}
+  .person h3{margin-bottom:2px}
+  .person .role{color:var(--red);font-weight:600;font-size:15px;margin-bottom:8px;display:block}
+  .person p{margin:0;color:var(--muted)}
 
-  /* ---------- Route / signature element ---------- */
-  .route {
-    background: var(--paper);
-    padding: 70px 0 90px;
-    border-bottom: 1px solid var(--line);
-  }
-  .route-heading {
-    font-family: var(--display);
-    font-size: 1.6rem;
-    font-weight: 500;
-    margin-bottom: 8px;
-  }
-  .route-sub {
-    color: var(--ink-soft);
-    max-width: 60ch;
-    margin-bottom: 48px;
-    font-size: 0.98rem;
-  }
-  .route-line-wrap { position: relative; padding-top: 10px; }
-  .route-svg { width: 100%; height: 3px; overflow: visible; }
-  .route-svg path {
-    stroke: var(--line);
-    stroke-width: 2;
-  }
-  .route-svg path.draw {
-    stroke: var(--gold);
-    stroke-dasharray: 1000;
-    stroke-dashoffset: 1000;
-    animation: draw 1.8s ease forwards;
-    animation-play-state: paused;
-  }
-  .route-svg.in-view path.draw { animation-play-state: running; }
-  @keyframes draw { to { stroke-dashoffset: 0; } }
+  /* Contact */
+  .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:40px}
+  .contact dl{margin:0}
+  .contact dt{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-top:18px}
+  .contact dd{margin:4px 0 0}
+  form{background:#fff;border:1px solid var(--navy-line);border-radius:var(--radius);padding:28px;display:grid;gap:14px}
+  label{font-size:14px;font-weight:600;color:var(--navy-dark);display:grid;gap:6px}
+  input,textarea{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--navy-line);border-radius:8px;width:100%}
+  input:focus,textarea:focus{outline:2px solid var(--navy);border-color:var(--navy)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .hint{font-size:14px;color:var(--muted);margin:0}
+  form button{font:inherit;cursor:pointer;justify-self:start}
 
-  .waypoints {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-    margin-top: -6px;
-  }
-  .waypoint { position: relative; padding-top: 30px; }
-  .waypoint::before {
-    content: "";
-    position: absolute;
-    top: -4px;
-    left: 0;
-    width: 11px;
-    height: 11px;
-    border-radius: 50%;
-    background: var(--paper);
-    border: 2px solid var(--gold);
-  }
-  .waypoint .wp-time {
-    font-family: var(--mono);
-    font-size: 0.74rem;
-    color: var(--gold-dark);
-    letter-spacing: 0.04em;
-  }
-  .waypoint h4 {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 1.02rem;
-    margin: 6px 0 6px;
-    color: var(--teal-dark);
-  }
-  .waypoint p { font-size: 0.88rem; color: var(--ink-soft); }
+  /* Legal */
+  .legal{font-size:15px;color:var(--muted)}
+  .legal h2{font-size:26px;margin-bottom:16px}
+  .legal h3{font-size:16px;margin:20px 0 4px}
+  .legal p{margin:0 0 8px}
+  .legal .grid2{margin-top:0;gap:48px}
+  .draft{background:#FFF6E5;border:1px solid #F0D9A8;border-radius:8px;padding:10px 14px;color:#6B5220}
 
-  /* ---------- Section generic ---------- */
-  section { padding: 90px 0; }
-  .section-label {
-    font-family: var(--mono);
-    font-size: 0.76rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--gold-dark);
-    margin-bottom: 14px;
-  }
-  h2.section-title {
-    font-family: var(--display);
-    font-weight: 500;
-    font-size: clamp(1.6rem, 3vw, 2.3rem);
-    color: var(--teal-dark);
-    max-width: 20ch;
-    margin-bottom: 20px;
-  }
-  .section-intro {
-    color: var(--ink-soft);
-    max-width: 62ch;
-    font-size: 1rem;
-    margin-bottom: 52px;
-  }
+  footer{background:var(--navy-dark);color:#C3CCD7;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+  footer .f-brand{display:flex;align-items:center;gap:12px}
+  footer img{width:40px;height:40px}
+  footer a{color:#fff;text-decoration:none;margin-left:18px}
 
-  /* ---------- Team ---------- */
-  .team { background: var(--bg-panel); }
-  .team-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-  }
-  .team-card {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    padding: 36px;
-  }
-  .team-card .avatar {
-    width: 56px; height: 56px;
-    border-radius: 50%;
-    background: var(--teal-dark);
-    color: var(--paper);
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--display);
-    font-size: 1.2rem;
-    margin-bottom: 22px;
-  }
-  .team-card h3 {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 1.25rem;
-    color: var(--teal-dark);
-  }
-  .team-card .role {
-    font-family: var(--mono);
-    font-size: 0.8rem;
-    color: var(--gold-dark);
-    margin: 6px 0 16px;
-  }
-  .team-card p.bio { font-size: 0.94rem; color: var(--ink-soft); }
-  .lang-tags { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
-  .lang-tags span {
-    font-family: var(--mono);
-    font-size: 0.72rem;
-    border: 1px solid var(--line);
-    padding: 3px 9px;
-    border-radius: 20px;
-    color: var(--ink-soft);
-  }
+  .mobile-cta{display:none}
 
-  /* ---------- Leistungen ---------- */
-  .services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
+  @media (max-width:980px){
+    nav.main a:not(.btn){display:none}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-logo{display:none}
+    .grid3{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .team,.contact,.legal .grid2{grid-template-columns:1fr}
   }
-  .service-card {
-    background: var(--paper);
-    padding: 34px 30px;
-  }
-  .service-card .num {
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    color: var(--gold-dark);
-  }
-  .service-card h3 {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 1.12rem;
-    margin: 12px 0 10px;
-    color: var(--teal-dark);
-  }
-  .service-card p { font-size: 0.9rem; color: var(--ink-soft); }
-
-  .service-note {
-    margin-top: 36px;
-    padding: 22px 26px;
-    border-left: 3px solid var(--gold);
-    background: var(--bg-panel);
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-  }
-
-  /* ---------- Fragebogen ---------- */
-  .fragebogen { background: var(--teal-dark); color: var(--paper); }
-  .fragebogen .section-label { color: #D9C08A; }
-  .fragebogen h2.section-title { color: var(--paper); }
-  .fragebogen .section-intro { color: #C7D3CD; }
-  .fb-box {
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    background: rgba(246,245,238,0.05);
-    border: 1px solid rgba(246,245,238,0.18);
-    border-radius: 6px;
-    padding: 40px;
-    flex-wrap: wrap;
-  }
-  .fb-icon {
-    flex-shrink: 0;
-    width: 64px; height: 64px;
-    border-radius: 50%;
-    border: 1px solid var(--gold);
-    display: flex; align-items: center; justify-content: center;
-  }
-  .fb-text { flex: 1; min-width: 240px; }
-  .fb-text h3 {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 1.2rem;
-    margin-bottom: 10px;
-  }
-  .fb-text p { color: #C7D3CD; font-size: 0.94rem; max-width: 55ch; }
-  .fb-steps {
-    margin-top: 18px;
-    display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    color: #D9C08A;
-  }
-
-  /* ---------- Kontakt ---------- */
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-  }
-  .info-block { margin-bottom: 28px; }
-  .info-block .label {
-    font-family: var(--mono);
-    font-size: 0.76rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--gold-dark);
-    margin-bottom: 6px;
-  }
-  .info-block .val { font-size: 1rem; color: var(--ink); }
-
-  form.contact-form { display: flex; flex-direction: column; gap: 16px; }
-  form.contact-form label {
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--teal-dark);
-    margin-bottom: 6px;
-    display: block;
-  }
-  form.contact-form input,
-  form.contact-form select,
-  form.contact-form textarea {
-    width: 100%;
-    padding: 12px 14px;
-    border: 1px solid var(--line);
-    border-radius: 3px;
-    background: var(--paper);
-    font-family: var(--body);
-    font-size: 0.95rem;
-    color: var(--ink);
-  }
-  form.contact-form input:focus,
-  form.contact-form select:focus,
-  form.contact-form textarea:focus {
-    outline: 2px solid var(--gold);
-    outline-offset: 1px;
-  }
-  form.contact-form textarea { resize: vertical; min-height: 110px; }
-  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .form-note {
-    font-size: 0.82rem;
-    color: var(--ink-soft);
-    margin-top: -4px;
-  }
-
-  /* ---------- Footer ---------- */
-  footer {
-    background: var(--teal-dark);
-    color: #A9B8B2;
-    padding: 46px 0 30px;
-    font-size: 0.86rem;
-  }
-  .footer-top {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid rgba(246,245,238,0.14);
-    margin-bottom: 22px;
-  }
-  footer a { text-decoration: none; color: #C7D3CD; }
-  footer a:hover { color: var(--gold); }
-  .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
-
-  @media (max-width: 860px) {
-    nav.links { display: none; }
-    .team-grid, .contact-grid { grid-template-columns: 1fr; }
-    .services-grid { grid-template-columns: 1fr; }
-    .waypoints { grid-template-columns: 1fr 1fr; row-gap: 30px; }
-    .form-row { grid-template-columns: 1fr; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .route-svg path.draw { animation: none; stroke-dashoffset: 0; }
-    html { scroll-behavior: auto; }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section{padding:60px 0}
+    .brand img{width:44px;height:44px}
+    .brand span{display:none}
+    nav.main{display:none}
+    .paths,.grid3,.grid2,.steps,.row2{grid-template-columns:1fr}
+    .anamnese{grid-template-columns:1fr;padding:28px}
+    .person{flex-direction:column}
+    .mobile-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center;box-shadow:0 10px 24px rgba(23,42,64,.35)}
+    footer{padding-bottom:90px}
+    footer a{margin:0 18px 0 0}
   }
 </style>
 </head>
 <body>
 
-<header class="nav">
-  <div class="nav-inner">
-    <div class="brand">Dr. Elias <span>&</span> Elias</div>
-    <nav class="links">
-      <a href="#start">Startseite</a>
+<header>
+  <div class="head">
+    <a class="brand" href="#start" aria-label="Narkose Elias – zur Startseite">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGlhcyBQcmF4aXMg4oCTIEZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGNEY1RjYiLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI0I5QkZDNiIvPjxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiNFOEVBRUMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5QkEzQUMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic2lsdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjJGM0Y0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzNDOUNGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImVrZyIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI1IiBzdG9wLWNvbG9yPSIjRDMzNDNBIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiNEMzM0M0EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggaWQ9ImFyYyIgZD0iTSAxOSAxMDAgQSA4MSA4MSAwIDAgMCAxODEgMTAwIi8+PC9kZWZzPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iOTkiIGZpbGw9InVybCgjcmluZykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk0IiBmaWxsPSIjMjIzQjU3Ii8+PHRleHQgeD0iMTAwIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTE2IiBmaWxsPSJ1cmwoI3NpbHZlcikiPkU8L3RleHQ+PHBhdGggZD0iTTI2IDg0IEg3NyBMODYgNTIgTDk2IDEwMiBMMTA3IDcyIEwxMTMgOTIgTDExNyA4NCBIMTc0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZWtnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjEwMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNGRkZGRkYiPkVsaWFzPC90ZXh0Pjx0ZXh0IHg9IjEwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNDM0M5Q0YiPlByYXhpczwvdGV4dD48dGV4dCBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSIuMyI+PHRleHRQYXRoIGhyZWY9IiNhcmMiIHhsaW5rOmhyZWY9IiNhcmMiIHN0YXJ0T2Zmc2V0PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llPC90ZXh0UGF0aD48L3RleHQ+PC9zdmc+" alt="">
+      <div><b>Narkose Elias</b><span>Mobile Anästhesie · Hattingen &amp; Ruhrgebiet</span></div>
+    </a>
+    <nav class="main" aria-label="Hauptmenü">
+      <a href="#patienten">Für Patienten</a>
+      <a href="#praxen">Für Praxen</a>
       <a href="#team">Über uns</a>
-      <a href="#leistungen">Leistungen</a>
-      <a href="#fragebogen">Fragebogen</a>
-      <a href="#kontakt" class="nav-cta">Kontakt</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary" href="https://anamnese.narkose-elias.de">Anamnesebogen starten</a>
     </nav>
   </div>
 </header>
 
-<section class="hero" id="start">
-  <div class="wrap">
-    <div class="hero-eyebrow">BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias</div>
-    <h1>Anästhesie, die <em>zum Eingriff kommt</em> — nicht umgekehrt</h1>
-    <p class="lead">Wir begleiten operierende Kolleginnen und Kollegen direkt vor Ort — mit voller anästhesiologischer Versorgung, ohne dass Patienten in eine fremde Klinik überwiesen werden müssen.</p>
-    <div class="hero-actions">
-      <a href="#kontakt" class="btn btn-primary">Anfrage stellen</a>
-      <a href="#leistungen" class="btn btn-ghost">Leistungen ansehen</a>
+<main id="start">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Fachärzte für Anästhesiologie</p>
+      <h1>Anästhesie, die zum Eingriff kommt – nicht umgekehrt.</h1>
+      <p class="lead">Wir begleiten Sie sicher und ruhig durch Ihre Narkose – direkt in der Praxis Ihres Operateurs. Ohne Umweg über eine fremde Klinik.</p>
+      <div class="paths">
+        <a class="path" href="#patienten">
+          <small>Ich bin</small><strong>Patient/in</strong><span>Vorbereitung &amp; Anamnesebogen →</span>
+        </a>
+        <a class="path" href="#praxen">
+          <small>Ich bin</small><strong>Operateur/in</strong><span>Zusammenarbeit anfragen →</span>
+        </a>
+      </div>
+      <div class="langs" aria-label="Sprachen"><span>Deutsch</span><span>Română</span><span>English</span><span lang="ar">العربية</span></div>
     </div>
+    <img class="hero-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGlhcyBQcmF4aXMg4oCTIEZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGNEY1RjYiLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI0I5QkZDNiIvPjxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiNFOEVBRUMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5QkEzQUMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic2lsdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjJGM0Y0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzNDOUNGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImVrZyIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI1IiBzdG9wLWNvbG9yPSIjRDMzNDNBIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiNEMzM0M0EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggaWQ9ImFyYyIgZD0iTSAxOSAxMDAgQSA4MSA4MSAwIDAgMCAxODEgMTAwIi8+PC9kZWZzPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iOTkiIGZpbGw9InVybCgjcmluZykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk0IiBmaWxsPSIjMjIzQjU3Ii8+PHRleHQgeD0iMTAwIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTE2IiBmaWxsPSJ1cmwoI3NpbHZlcikiPkU8L3RleHQ+PHBhdGggZD0iTTI2IDg0IEg3NyBMODYgNTIgTDk2IDEwMiBMMTA3IDcyIEwxMTMgOTIgTDExNyA4NCBIMTc0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZWtnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjEwMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNGRkZGRkYiPkVsaWFzPC90ZXh0Pjx0ZXh0IHg9IjEwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNDM0M5Q0YiPlByYXhpczwvdGV4dD48dGV4dCBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSIuMyI+PHRleHRQYXRoIGhyZWY9IiNhcmMiIHhsaW5rOmhyZWY9IiNhcmMiIHN0YXJ0T2Zmc2V0PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llPC90ZXh0UGF0aD48L3RleHQ+PC9zdmc+" alt="Logo Elias Praxis – Fachärzte für Anästhesiologie">
   </div>
 </section>
 
-<section class="route">
-  <div class="wrap">
-    <div class="route-heading">So läuft eine Zusammenarbeit ab</div>
-    <p class="route-sub">Vom ersten Kontakt bis zur Nachsorge — wir reisen zu Ihrer Praxis oder Ihrem OP-Standort und bringen die komplette Ausstattung mit.</p>
-    <div class="route-line-wrap">
-      <svg class="route-svg" viewBox="0 0 1000 3" preserveAspectRatio="none">
-        <path d="M0,1.5 L1000,1.5" />
-        <path class="draw" d="M0,1.5 L1000,1.5" />
-      </svg>
-      <div class="waypoints">
-        <div class="waypoint">
-          <div class="wp-time">Schritt 1</div>
-          <h4>Anfrage</h4>
-          <p>Sie melden den geplanten Eingriff und Termin — wir prüfen Machbarkeit und Anästhesieform.</p>
-        </div>
-        <div class="waypoint">
-          <div class="wp-time">Schritt 2</div>
-          <h4>Vorgespräch</h4>
-          <p>Anamnese und Aufklärung, inklusive Anästhesie-Fragebogen für den Patienten.</p>
-        </div>
-        <div class="waypoint">
-          <div class="wp-time">Schritt 3</div>
-          <h4>Vor Ort</h4>
-          <p>Wir bringen Monitoring und Ausrüstung mit und übernehmen die Anästhesie während des Eingriffs.</p>
-        </div>
-        <div class="waypoint">
-          <div class="wp-time">Schritt 4</div>
-          <h4>Nachsorge</h4>
-          <p>Überwachung im Aufwachraum vor Ort sowie Abrechnung nach GOÄ.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<svg class="ekg" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16 H560 L572 4 L586 26 L598 10 L606 18 L612 16 H1200" fill="none" stroke="#D3343A" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
 
-<section class="team" id="team">
+<!-- PATIENTEN -->
+<section id="patienten">
   <div class="wrap">
-    <div class="section-label">Über uns</div>
-    <h2 class="section-title">Zwei Fachärzte, ein mobiles Team</h2>
-    <p class="section-intro">Die Berufsausübungsgemeinschaft Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias bündelt anästhesiologische Expertise, die dorthin kommt, wo operiert wird.</p>
-    <div class="team-grid">
-      <div class="team-card">
-        <div class="avatar">AE</div>
-        <h3>Dr. medic Alexandra Elias</h3>
-        <div class="role">Fachärztin für Anästhesiologie</div>
-        <p class="bio">Verantwortlich für Anästhesieplanung und Patientenaufklärung im mobilen Praxisbetrieb.</p>
-      </div>
-      <div class="team-card">
-        <div class="avatar">SE</div>
-        <h3>Dr. medic Sam Elias</h3>
-        <div class="role">Facharzt für Anästhesiologie</div>
-        <p class="bio">Zuständig für Durchführung der Anästhesie vor Ort sowie Koordination mit den zuweisenden Praxen.</p>
-        <div class="lang-tags">
-          <span>Deutsch</span><span>Română</span><span>English</span><span>العربية</span>
-        </div>
-      </div>
+    <p class="eyebrow">Für Patienten</p>
+    <h2>So läuft Ihre Narkose ab</h2>
+    <p class="lead">Wir kommen zu Ihrem Eingriff in die Praxis Ihres Operateurs. Sie haben dort einen festen Ansprechpartner – von der Vorbereitung bis Sie wieder sicher zu Hause sind.</p>
+    <div class="steps">
+      <div class="step"><h3>Bogen online ausfüllen</h3><p>Vor dem Termin füllen Sie den Anamnesebogen bequem am Handy oder PC aus.</p></div>
+      <div class="step"><h3>Aufklärungsgespräch</h3><p>Wir besprechen Ihre Angaben, beantworten Fragen und wählen gemeinsam das passende Verfahren.</p></div>
+      <div class="step"><h3>Narkose</h3><p>Während des Eingriffs überwachen wir Sie mit vollständigem Monitoring – die ganze Zeit.</p></div>
+      <div class="step"><h3>Sicher nach Hause</h3><p>Nach dem Aufwachen bleiben Sie unter Beobachtung, bis Sie in Begleitung nach Hause gehen können.</p></div>
     </div>
-  </div>
-</section>
 
-<section class="leistungen" id="leistungen">
-  <div class="wrap">
-    <div class="section-label">Leistungen</div>
-    <h2 class="section-title">Mobile Anästhesie für zuweisende Praxen</h2>
-    <p class="section-intro">Wir übernehmen die anästhesiologische Versorgung direkt am Ort des Eingriffs — abgestimmt auf die jeweilige Praxis und den geplanten Eingriff.</p>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="num">01</div>
-        <h3>Allgemeinanästhesie</h3>
-        <p>Vollnarkose für ambulante Eingriffe, inklusive vollständigem Monitoring vor Ort.</p>
-      </div>
-      <div class="service-card">
-        <div class="num">02</div>
-        <h3>Sedierung</h3>
-        <p>Analgosedierung für kürzere oder weniger invasive Eingriffe.</p>
-      </div>
-      <div class="service-card">
-        <div class="num">03</div>
-        <h3>Regionalanästhesie</h3>
-        <p>Örtliche Betäubungsverfahren als Alternative oder Ergänzung zur Vollnarkose.</p>
-      </div>
-      <div class="service-card">
-        <div class="num">04</div>
-        <h3>Perioperative Betreuung</h3>
-        <p>Aufklärung, Vorbereitung und Überwachung im Aufwachraum vor Ort.</p>
-      </div>
-      <div class="service-card">
-        <div class="num">05</div>
-        <h3>Koordination mit der Praxis</h3>
-        <p>Terminabstimmung und Ablauforganisation gemeinsam mit dem operierenden Team.</p>
-      </div>
-      <div class="service-card">
-        <div class="num">06</div>
-        <h3>Abrechnung nach GOÄ</h3>
-        <p>Transparente privatärztliche Abrechnung nach der Gebührenordnung für Ärzte.</p>
-      </div>
-    </div>
-    <div class="fb-box" style="background: var(--bg-panel); border-color: var(--line); margin-top: 36px;">
-      <div class="fb-icon" style="border-color: var(--gold-dark);">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8F6C2E" stroke-width="1.6">
-          <path d="M12 21s-7-4.4-9.5-9C1 8.4 2.8 5 6.2 5c2 0 3.3 1.1 3.8 2 .5-.9 1.8-2 3.8-2 3.4 0 5.2 3.4 3.7 7-2.5 4.6-9.5 9-9.5 9z"/>
-        </svg>
-      </div>
-      <div class="fb-text">
-        <h3 style="color: var(--teal-dark);">Spezialisiert auf Angstpatienten</h3>
-        <p style="color: var(--ink-soft);">Ein Teil unserer Arbeit ist die Begleitung von Patient*innen mit ausgeprägter Angst vor Narkose oder Eingriff. Im Vorgespräch nehmen wir uns dafür bewusst mehr Zeit — für ausführliche Aufklärung, ein ruhiges Einleiten der Anästhesie und individuelle Betreuung vor Ort.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="fragebogen" id="fragebogen">
-  <div class="wrap">
-    <div class="section-label">Vor Ihrem Termin</div>
-    <h2 class="section-title">Anästhesie-Fragebogen</h2>
-    <p class="section-intro">Damit wir Sie sicher betreuen können, füllen Sie vor dem Eingriff einen Anästhesie-Fragebogen aus — er bildet die Grundlage für das Vorgespräch.</p>
-    <div class="fb-box">
-      <div class="fb-icon">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E7C888" stroke-width="1.6">
-          <path d="M8 4h8a2 2 0 0 1 2 2v13l-6-3-6 3V6a2 2 0 0 1 2-2z"/>
-          <path d="M9 9h6M9 13h4"/>
-        </svg>
-      </div>
-      <div class="fb-text">
-        <h3>Aufklärungs- und Anamnesebogen</h3>
-        <p>Der Bogen informiert über Ablauf, Verhaltensregeln und Risiken der ambulanten Anästhesie und erfasst Vorerkrankungen, Medikamente und bisherige Erfahrungen mit Narkosen. Bitte ausgefüllt zum Vorgespräch mitbringen.</p>
-        <div class="fb-steps">
-          <span>PDF herunterladen</span>
-          <span>Ausfüllen</span>
-          <span>Zum Vorgespräch mitbringen</span>
-        </div>
-      </div>
-      <a href="Anaesthesie-Fragebogen.pdf" download class="btn btn-primary">Fragebogen herunterladen</a>
-    </div>
-  </div>
-</section>
-
-<section id="kontakt">
-  <div class="wrap">
-    <div class="section-label">Kontakt</div>
-    <h2 class="section-title">Anfrage für eine Zusammenarbeit</h2>
-    <p class="section-intro">Schreiben Sie uns — als zuweisende Praxis oder mit einer allgemeinen Frage zu einem geplanten Eingriff.</p>
-    <div class="contact-grid">
+    <div class="anamnese" id="anamnese">
       <div>
-        <div class="info-block">
-          <div class="label">Praxis</div>
-          <div class="val">BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias</div>
-        </div>
-        <div class="info-block">
-          <div class="label">Sprachen</div>
-          <div class="val">Deutsch, Română, English, العربية</div>
-        </div>
-        <div class="info-block">
-          <div class="label">Abrechnung</div>
-          <div class="val">Privatärztlich nach GOÄ</div>
-        </div>
+        <h3>Anamnesebogen online ausfüllen</h3>
+        <p>Dauert etwa 10 Minuten. Ihre Angaben werden verschlüsselt direkt auf unserem eigenen Praxis-Server gespeichert – nicht bei einem Fremdanbieter.</p>
       </div>
-      <form class="contact-form" action="https://formsubmit.co/dr.s.elias@outlook.com" method="POST">
-        <input type="hidden" name="_subject" value="Neue Anfrage über die Praxis-Website">
+      <a class="btn" href="https://anamnese.narkose-elias.de">Anamnesebogen starten</a>
+    </div>
+
+    <div class="grid3 info">
+      <div class="card"><h3>Nüchtern bleiben</h3><ul><li>Bis 6 Stunden vorher: leichte Mahlzeit</li><li>Bis 2 Stunden vorher: klare Flüssigkeit (Wasser, Tee ohne Milch)</li><li>Danach nichts mehr essen, trinken, kauen oder rauchen</li></ul></div>
+      <div class="card"><h3>Medikamente</h3><ul><li>Nehmen Sie Ihre Medikamente wie besprochen</li><li>Blutverdünner und Diabetes-Medikamente vorher mit uns abklären</li><li>Bringen Sie Ihren Medikamentenplan mit</li></ul></div>
+      <div class="card"><h3>Am OP-Tag mitbringen</h3><ul><li>Versichertenkarte und Ausweis</li><li>Medikamentenplan, Allergie- und Narkosepass</li><li>Bequeme Kleidung, kein Make-up, kein Schmuck</li></ul></div>
+      <div class="card"><h3>Begleitung &amp; Heimweg</h3><ul><li>Lassen Sie sich abholen und begleiten</li><li>24 Stunden kein Auto fahren, keine Maschinen bedienen</li><li>Keine wichtigen Entscheidungen am selben Tag</li></ul></div>
+      <div class="card"><h3>Kinder</h3><ul><li>Ein Elternteil begleitet das Kind bis zum Einschlafen</li><li>Kuscheltier oder Lieblingsspielzeug ist willkommen</li></ul></div>
+      <div class="card"><h3>Erkältet?</h3><ul><li>Bei Fieber, Husten oder Infekt rufen Sie uns bitte vorher an</li><li>Gemeinsam entscheiden wir, ob der Termin stattfinden kann</li></ul></div>
+    </div>
+
+    <div class="calm">
+      <h3>Angst vor der Narkose? Das ist völlig normal.</h3>
+      <p>Die Begleitung von Patientinnen und Patienten mit ausgeprägter Angst ist ein Schwerpunkt unserer Arbeit. Wir nehmen uns im Vorgespräch bewusst mehr Zeit, erklären jeden Schritt, leiten die Narkose ruhig ein und bleiben die ganze Zeit bei Ihnen – auf Wunsch auch auf Rumänisch, Englisch oder Arabisch.</p>
+    </div>
+    <p class="note">Diese Hinweise gelten allgemein. Im Aufklärungsgespräch erhalten Sie die für Sie verbindlichen Anweisungen.</p>
+  </div>
+</section>
+
+<!-- PRAXEN -->
+<section id="praxen" class="soft">
+  <div class="wrap">
+    <p class="eyebrow">Für Praxen</p>
+    <h2>Mobile Anästhesie für operierende Praxen</h2>
+    <p class="lead">Wir übernehmen die anästhesiologische Versorgung direkt am Ort des Eingriffs – abgestimmt auf Ihre Praxis und den geplanten Eingriff. Monitoring und Ausrüstung bringen wir mit.</p>
+    <div class="grid3">
+      <div class="card"><span class="num">01</span><h3>Allgemeinanästhesie</h3><p>Vollnarkose für ambulante Eingriffe, mit vollständigem Monitoring vor Ort.</p></div>
+      <div class="card"><span class="num">02</span><h3>Sedierung</h3><p>Analgosedierung für kürzere oder weniger invasive Eingriffe.</p></div>
+      <div class="card"><span class="num">03</span><h3>Regionalanästhesie</h3><p>Örtliche Betäubungsverfahren als Alternative oder Ergänzung zur Vollnarkose.</p></div>
+      <div class="card"><span class="num">04</span><h3>Perioperative Betreuung</h3><p>Aufklärung, Vorbereitung und Überwachung im Aufwachraum vor Ort.</p></div>
+      <div class="card"><span class="num">05</span><h3>Koordination mit der Praxis</h3><p>Terminabstimmung und Ablauforganisation gemeinsam mit Ihrem OP-Team.</p></div>
+      <div class="card"><span class="num">06</span><h3>Abrechnung nach GOÄ</h3><p>Transparente privatärztliche Abrechnung nach der Gebührenordnung für Ärzte – direkt über uns.</p></div>
+    </div>
+
+    <h3 style="margin-top:56px;font-size:24px">So läuft eine Zusammenarbeit ab</h3>
+    <div class="steps">
+      <div class="step"><h3>Anfrage</h3><p>Sie melden Eingriff und Termin – wir prüfen Machbarkeit und Anästhesieform.</p></div>
+      <div class="step"><h3>Vorgespräch</h3><p>Ihr Patient füllt den Anamnesebogen online aus, wir klären ihn auf.</p></div>
+      <div class="step"><h3>Vor Ort</h3><p>Wir bringen Monitoring und Ausrüstung mit und übernehmen die Anästhesie.</p></div>
+      <div class="step"><h3>Nachsorge</h3><p>Überwachung im Aufwachraum vor Ort und Abrechnung nach GOÄ.</p></div>
+    </div>
+    <p style="margin-top:36px"><a class="btn btn-primary" href="#kontakt">Zusammenarbeit anfragen</a></p>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="wrap">
+    <p class="eyebrow">Über uns</p>
+    <h2>Zwei Fachärzte, ein mobiles Team</h2>
+    <p class="lead">Die Berufsausübungsgemeinschaft Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias bündelt anästhesiologische Erfahrung, die dorthin kommt, wo operiert wird.</p>
+    <div class="team">
+      <div class="person"><div class="photo">Foto<br>folgt</div><div><h3>Dr. medic Alexandra Elias</h3><span class="role">Fachärztin für Anästhesiologie</span><p>Verantwortlich für Anästhesieplanung und Patientenaufklärung im mobilen Praxisbetrieb.</p></div></div>
+      <div class="person"><div class="photo">Foto<br>folgt</div><div><h3>Dr. medic Sam Elias</h3><span class="role">Facharzt für Anästhesiologie</span><p>Zuständig für die Durchführung der Anästhesie vor Ort und die Koordination mit den Praxen.</p></div></div>
+    </div>
+    <div class="langs" aria-label="Sprachen"><span>Deutsch</span><span>Română</span><span>English</span><span lang="ar">العربية</span></div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="soft">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h2>Sprechen Sie uns an</h2>
+    <div class="contact">
+      <dl>
+        <dt>Praxis</dt><dd>BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias<br>Zum Ludwigstal 25<br>45527 Hattingen</dd>
+        <dt>Telefon</dt><dd>Sam Elias: <a href="tel:+491629026870">0162 902 68 70</a><br>Alexandra Elias: <a href="tel:+491629044340">0162 904 43 40</a></dd>
+        <dt>E-Mail</dt><dd><a href="mailto:Dr.S.Elias@outlook.com">Dr.S.Elias@outlook.com</a></dd>
+        <dt>Abrechnung</dt><dd>Privatärztlich nach GOÄ</dd>
+      </dl>
+      <form action="https://formsubmit.co/Dr.S.Elias@outlook.com" method="POST">
+        <input type="hidden" name="_subject" value="Neue Anfrage über narkose-elias.de">
         <input type="hidden" name="_template" value="table">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="form-row">
-          <div>
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" required>
-          </div>
-          <div>
-            <label for="praxis">Praxis / Institution</label>
-            <input id="praxis" name="praxis" type="text">
-          </div>
+        <div class="row2">
+          <label>Name<input name="Name" required autocomplete="name"></label>
+          <label>Praxis / Institution<input name="Praxis" autocomplete="organization"></label>
         </div>
-        <div class="form-row">
-          <div>
-            <label for="email">E-Mail</label>
-            <input id="email" name="email" type="email" required>
-          </div>
-          <div>
-            <label for="telefon">Telefon</label>
-            <input id="telefon" name="telefon" type="tel">
-          </div>
+        <div class="row2">
+          <label>E-Mail<input type="email" name="email" required autocomplete="email"></label>
+          <label>Telefon<input type="tel" name="Telefon" autocomplete="tel"></label>
         </div>
-        <div>
-          <label for="nachricht">Nachricht</label>
-          <textarea id="nachricht" name="nachricht" required placeholder="z. B. geplanter Eingriff, gewünschter Termin, Ort"></textarea>
-        </div>
-        <p class="form-note">Anfragen gehen direkt per E-Mail ein. Beim allerersten Versand kommt einmalig eine Bestätigungs-E-Mail von FormSubmit — dort auf den Aktivierungslink klicken, danach funktioniert das Formular dauerhaft.</p>
-        <button type="submit" class="btn btn-primary" style="align-self: flex-start; border: none; cursor: pointer;">Anfrage senden</button>
+        <label>Nachricht<textarea name="Nachricht" rows="5" required></textarea></label>
+        <p class="hint">Bitte schicken Sie über dieses Formular keine Gesundheitsdaten. Dafür ist der Anamnesebogen da.</p>
+        <button class="btn btn-primary" type="submit">Anfrage senden</button>
       </form>
     </div>
   </div>
 </section>
 
-<section id="impressum" style="background: var(--bg-panel); padding: 70px 0;">
-  <div class="wrap">
-    <div class="section-label">Rechtliches</div>
-    <h2 class="section-title" style="font-size: 1.5rem;">Impressum</h2>
-    <div style="max-width: 62ch; font-size: 0.94rem; color: var(--ink-soft); line-height: 1.8;">
-      <p><strong style="color: var(--teal-dark);">Angaben gemäß § 5 TMG</strong><br>
-      BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias<br>
-      Praxis für Anästhesiologie<br>
-      Zum Ludwigstal 25<br>
-      45527 Hattingen</p>
-      <p><strong style="color: var(--teal-dark);">Kontakt</strong><br>
-      Telefon: 0162 90 268 70<br>
-      E-Mail: Dr.S.Elias@outlook.com</p>
-      <p><strong style="color: var(--teal-dark);">Berufsbezeichnung und berufsrechtliche Regelungen</strong><br>
-      Fachärztin/Facharzt für Anästhesiologie, verliehen in Deutschland.<br>
-      Zuständige Kammer: [Ärztekammer Westfalen-Lippe — bitte prüfen/ergänzen]<br>
-      Es gelten die Berufsordnung sowie die Gebührenordnung für Ärzte (GOÄ).</p>
-      <p><strong style="color: var(--teal-dark);">Umsatzsteuer-ID / Steuernummer</strong><br>
-      32350024446</p>
-      <p><strong style="color: var(--teal-dark);">Inhaltlich verantwortlich gemäß § 18 Abs. 2 MStV</strong><br>
-      Dr. medic Alexandra Elias, Dr. medic Sam Elias (Anschrift wie oben)</p>
-      <p style="font-size: 0.84rem; opacity: 0.85;">Hinweis: Die zuständige Kammer ist als [Ärztekammer Westfalen-Lippe] eingetragen — bitte bestätigen. Im Zweifel vor Veröffentlichung von einer Rechtsberatung oder der zuständigen Ärztekammer prüfen lassen.</p>
+<!-- RECHTLICHES -->
+<section class="legal">
+  <div class="wrap grid2">
+    <div id="impressum">
+      <h2>Impressum</h2>
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias<br>Praxis für Anästhesiologie<br>Zum Ludwigstal 25<br>45527 Hattingen</p>
+      <h3>Kontakt</h3>
+      <p>Telefon: 0162 902 68 70<br>E-Mail: Dr.S.Elias@outlook.com</p>
+      <h3>Berufsbezeichnung und berufsrechtliche Regelungen</h3>
+      <p>Fachärztin / Facharzt für Anästhesiologie, verliehen in Deutschland.<br>Zuständige Kammer: Ärztekammer Westfalen-Lippe, Gartenstraße 210–214, 48147 Münster<br>Es gelten die Berufsordnung der Ärztekammer Westfalen-Lippe und die Gebührenordnung für Ärzte (GOÄ), einsehbar unter <a href="https://www.aekwl.de" rel="noopener">aekwl.de</a>.</p>
+      <h3>Steuernummer</h3>
+      <p>323/5002/4446</p>
+      <h3>Inhaltlich verantwortlich gemäß § 18 Abs. 2 MStV</h3>
+      <p>Dr. medic Alexandra Elias, Dr. medic Sam Elias (Anschrift wie oben)</p>
+    </div>
+    <div id="datenschutz">
+      <h2>Datenschutzerklärung</h2>
+      <h3>Verantwortliche Stelle</h3>
+      <p>BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias, Zum Ludwigstal 25, 45527 Hattingen, Dr.S.Elias@outlook.com</p>
+      <h3>Hosting</h3>
+      <p>Diese Website wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf verarbeitet Netlify technisch notwendige Daten wie IP-Adresse und Zeitpunkt des Zugriffs (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Wir setzen keine Cookies, kein Tracking und laden keine externen Schriftarten.</p>
+      <h3>Kontaktformular</h3>
+      <p>Ihre Angaben im Kontaktformular (Name, E-Mail, ggf. Telefon, Nachricht) werden über den Dienst FormSubmit per E-Mail an uns übermittelt und zur Bearbeitung Ihrer Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+      <h3>Online-Anamnesebogen</h3>
+      <p>Den Anamnesebogen füllen Sie auf unserem eigenen Praxis-Server aus (anamnese.narkose-elias.de). Die Übertragung ist verschlüsselt (TLS). Ihre Gesundheitsdaten verarbeiten wir zur Vorbereitung und Durchführung der Anästhesie (Art. 9 Abs. 2 lit. h DSGVO i. V. m. § 22 BDSG) und bewahren sie als Teil der Patientenakte nach § 630f BGB zehn Jahre auf. Es gilt die ärztliche Schweigepflicht; eine Weitergabe erfolgt nur an den behandelnden Operateur, soweit für Ihre Behandlung erforderlich.</p>
+      <h3>Ihre Rechte</h3>
+      <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie ein Beschwerderecht bei der Aufsichtsbehörde (Landesbeauftragte für Datenschutz und Informationsfreiheit NRW).</p>
+      <p class="draft">Entwurf – bitte vor Veröffentlichung fachlich prüfen lassen.</p>
     </div>
   </div>
 </section>
-
-<section id="datenschutz" style="padding: 70px 0;">
-  <div class="wrap">
-    <div class="section-label">Rechtliches</div>
-    <h2 class="section-title" style="font-size: 1.5rem;">Datenschutzerklärung</h2>
-    <div style="max-width: 62ch; font-size: 0.94rem; color: var(--ink-soft); line-height: 1.8;">
-      <p><strong style="color: var(--teal-dark);">Verantwortliche Stelle</strong><br>
-      BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias, Zum Ludwigstal 25, 45527 Hattingen, Dr.S.Elias@outlook.com</p>
-      <p><strong style="color: var(--teal-dark);">Kontaktformular</strong><br>
-      Wenn Sie das Kontaktformular nutzen, werden die von Ihnen angegebenen Daten (Name, E-Mail, ggf. Telefonnummer und Ihre Nachricht) zur Bearbeitung Ihrer Anfrage per E-Mail an uns übermittelt und dort verarbeitet. Der Versand erfolgt über den Formular-Dienstleister FormSubmit; es gelten dessen Datenschutzhinweise. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Anfragebearbeitung) bzw. lit. f (berechtigtes Interesse an einer funktionierenden Kontaktmöglichkeit).</p>
-      <p><strong style="color: var(--teal-dark);">Gesundheitsdaten aus dem Aufklärungsbogen</strong><br>
-      Der zum Download bereitgestellte Anästhesie-Fragebogen wird von Ihnen persönlich zum Vorgespräch mitgebracht und nicht über die Website übermittelt. Die dort erfassten Gesundheitsdaten unterliegen der ärztlichen Schweigepflicht und werden nach den gesetzlichen Vorgaben (u. a. Art. 9 DSGVO) verarbeitet.</p>
-      <p><strong style="color: var(--teal-dark);">Ihre Rechte</strong><br>
-      Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde.</p>
-      <p style="font-size: 0.84rem; opacity: 0.85;">Hinweis: Dies ist ein allgemeiner Entwurf und ersetzt keine individuelle Rechtsberatung. Bitte vor Veröffentlichung fachlich prüfen lassen, insbesondere im Hinblick auf die Verarbeitung von Gesundheitsdaten.</p>
-    </div>
-  </div>
-</section>
+</main>
 
 <footer>
   <div class="wrap">
-    <div class="footer-top">
-      <div class="brand" style="color: var(--paper);">Dr. Elias <span style="color: var(--gold);">&</span> Elias</div>
-      <div class="footer-links">
-        <a href="#impressum">Impressum</a>
-        <a href="#datenschutz">Datenschutz</a>
-        <a href="#kontakt">Kontakt</a>
-      </div>
-    </div>
-    <div>© 2026 BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias — Mobile Anästhesie.</div>
+    <div class="f-brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGlhcyBQcmF4aXMg4oCTIEZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InJpbmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGNEY1RjYiLz48c3RvcCBvZmZzZXQ9Ii40NSIgc3RvcC1jb2xvcj0iI0I5QkZDNiIvPjxzdG9wIG9mZnNldD0iLjciIHN0b3AtY29sb3I9IiNFOEVBRUMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5QkEzQUMiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic2lsdmVyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRjJGM0Y0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzNDOUNGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImVrZyIgeDE9IjAiIHgyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjI1IiBzdG9wLWNvbG9yPSIjRDMzNDNBIi8+PHN0b3Agb2Zmc2V0PSIuNzUiIHN0b3AtY29sb3I9IiNEMzM0M0EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNEMzM0M0EiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggaWQ9ImFyYyIgZD0iTSAxOSAxMDAgQSA4MSA4MSAwIDAgMCAxODEgMTAwIi8+PC9kZWZzPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iOTkiIGZpbGw9InVybCgjcmluZykiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijk0IiBmaWxsPSIjMjIzQjU3Ii8+PHRleHQgeD0iMTAwIiB5PSIxMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTE2IiBmaWxsPSJ1cmwoI3NpbHZlcikiPkU8L3RleHQ+PHBhdGggZD0iTTI2IDg0IEg3NyBMODYgNTIgTDk2IDEwMiBMMTA3IDcyIEwxMTMgOTIgTDExNyA4NCBIMTc0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZWtnKSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjEwMCIgeT0iMTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNGRkZGRkYiPkVsaWFzPC90ZXh0Pjx0ZXh0IHg9IjEwMCIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNDM0M5Q0YiPlByYXhpczwvdGV4dD48dGV4dCBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSIuMyI+PHRleHRQYXRoIGhyZWY9IiNhcmMiIHhsaW5rOmhyZWY9IiNhcmMiIHN0YXJ0T2Zmc2V0PSI1MCUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZhY2jDpHJ6dGUgZsO8ciBBbsOkc3RoZXNpb2xvZ2llPC90ZXh0UGF0aD48L3RleHQ+PC9zdmc+" alt=""><span>© 2026 BAG Dr. medic Alexandra Elias &amp; Dr. medic Sam Elias · Mobile Anästhesie</span></div>
+    <div><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#kontakt">Kontakt</a></div>
   </div>
 </footer>
 
-<script>
-  const svg = document.querySelector('.route-svg');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) svg.classList.add('in-view'); });
-  }, { threshold: 0.4 });
-  io.observe(svg);
-</script>
-
+<a class="btn btn-primary mobile-cta" href="https://anamnese.narkose-elias.de">Anamnesebogen starten</a>
 </body>
 </html>
